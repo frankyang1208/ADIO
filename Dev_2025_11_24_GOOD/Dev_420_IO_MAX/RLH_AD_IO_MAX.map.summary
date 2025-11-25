@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Nov 24 07:29:26 2025
+Quartus II Version : 11.0 Build 208 07/03/2011 SP 1 SJ Full Version
+Revision Name : RLH_AD_IO_MAX
+Top-level Entity Name : RLH_AD_IO_MAX
+Family : Cyclone IV E
+Total logic elements : 638
+    Total combinational functions : 389
+    Dedicated logic registers : 444
+Total registers : 444
+Total pins : 58
+Total virtual pins : 0
+Total memory bits : 4,096
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

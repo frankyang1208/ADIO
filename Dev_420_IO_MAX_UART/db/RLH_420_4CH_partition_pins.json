@@ -1,0 +1,225 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "TX_IO",
+					"strict" : false
+				},
+				{
+					"name" : "LED[15]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[14]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[13]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[12]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[11]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[10]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[9]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[8]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[7]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[6]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[5]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[4]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[3]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[2]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[1]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[0]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[15]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[14]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[13]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[12]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[11]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[10]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[9]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[8]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[7]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[6]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[5]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[4]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[3]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[2]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[1]",
+					"strict" : false
+				},
+				{
+					"name" : "IO[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[15]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[14]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[13]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[12]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[11]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[10]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[9]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[8]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[7]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[6]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[5]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[4]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[3]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[2]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SIO[0]",
+					"strict" : false
+				},
+				{
+					"name" : "FIBER_STATUS",
+					"strict" : false
+				},
+				{
+					"name" : "IO_SEL",
+					"strict" : false
+				},
+				{
+					"name" : "SUB_BRD_TYPE",
+					"strict" : false
+				},
+				{
+					"name" : "CLOCK10M",
+					"strict" : false
+				},
+				{
+					"name" : "RX_IO",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

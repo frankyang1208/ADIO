@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="RLH_AD_IO_MAX">
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|PLL:inst9|altpll:altpll_component" CBX_FILE_NAME="PLL_altpll1.v"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|fifo1:inst1|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_ajf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|fifo1:inst4|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_ajf1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

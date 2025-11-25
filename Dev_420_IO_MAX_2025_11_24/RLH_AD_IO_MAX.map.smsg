@@ -1,0 +1,4 @@
+Warning (10268): Verilog HDL information at transmitter_io.v(48): always construct contains both blocking and non-blocking assignments
+Warning (10273): Verilog HDL warning at IO_Interface.v(15): extended using "x" or "z"
+Warning (10268): Verilog HDL information at scan_io_data.v(32): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at receiver_io.v(69): always construct contains both blocking and non-blocking assignments

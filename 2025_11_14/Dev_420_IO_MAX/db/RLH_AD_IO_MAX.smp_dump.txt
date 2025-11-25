@@ -1,0 +1,19 @@
+
+State Machine - |RLH_AD_IO_MAX|manipulate_led_io:inst3|state
+Name state.FS_OUTPUT state.FS_READ_REQ state.FS_READ_DATA 
+state.FS_READ_REQ 0 0 0 
+state.FS_READ_DATA 0 1 1 
+state.FS_OUTPUT 1 1 0 
+
+State Machine - |RLH_AD_IO_MAX|scan_io_data:inst10|state
+Name state.000 state.SM_WRITE state.SM_WRITE_REQ state.SM_SCAN 
+state.000 0 0 0 0 
+state.SM_SCAN 1 0 0 1 
+state.SM_WRITE_REQ 1 0 1 0 
+state.SM_WRITE 1 1 0 0 
+
+State Machine - |RLH_AD_IO_MAX|transmitter_io:inst12|tx_state
+Name tx_state.REQ_DATA tx_state.TX_START tx_state.GET_DATA 
+tx_state.REQ_DATA 0 0 0 
+tx_state.GET_DATA 1 0 1 
+tx_state.TX_START 1 1 0 

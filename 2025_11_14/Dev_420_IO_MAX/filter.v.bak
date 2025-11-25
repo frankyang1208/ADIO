@@ -1,0 +1,15 @@
+module filter (data1,data2,data3,data4,data);
+input[15:0]  data1,data2,data3,data4;
+output[15:0] data;
+wire[15:0] data;
+reg[18:0] data_tmp;
+//reg[15:0] data_com;
+wire[15:0] data1_r,data2_r,data3_r,data4_r;
+	
+assign data1_r = data1;
+assign data2_r = data2;
+assign data3_r = data3;
+assign data4_r = data4;
+data_tmp = data1_r + data2_r + data3_r + data4_r;
+assign data = data_tmp[18:3];
+endmodule

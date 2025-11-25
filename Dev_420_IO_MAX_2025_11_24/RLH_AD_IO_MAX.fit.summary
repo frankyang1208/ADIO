@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Nov 21 17:47:06 2025
+Quartus II Version : 11.0 Build 208 07/03/2011 SP 1 SJ Full Version
+Revision Name : RLH_AD_IO_MAX
+Top-level Entity Name : RLH_AD_IO_MAX
+Family : Cyclone IV E
+Device : EP4CE6E22I7
+Timing Models : Final
+Total logic elements : 726 / 6,272 ( 12 % )
+    Total combinational functions : 498 / 6,272 ( 8 % )
+    Dedicated logic registers : 576 / 6,272 ( 9 % )
+Total registers : 576
+Total pins : 60 / 92 ( 65 % )
+Total virtual pins : 0
+Total memory bits : 2,304 / 276,480 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 30 ( 0 % )
+Total PLLs : 1 / 2 ( 50 % )

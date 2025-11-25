@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="RLH_AD_IO_MAX">
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|PLL:inst2|altpll:altpll_component" CBX_FILE_NAME="PLL_altpll1.v"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|fifo1:inst1|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_4lf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|fifo1:inst9|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_4lf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_AD_IO_MAX|uarttx_frame_sender_repeat:inst10|uarttx:uart|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_6bm.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

@@ -1,0 +1,108 @@
+module ADCControl(output reg cnvst,
+                  output reg rd,
+                  output reg ab,
+                  output reg[15:0] adata,
+                  output reg[15:0] bdata,
+                  output reg valid,
+                  
+                  input rst,
+                  input[15:0] datai,
+                  input busy,
+                  input eoc,
+                  input clk
+                  ); 
+           
+
+parameter FS_START   = 3'b000,
+          CV_START   = 3'b001,  //cnvst
+          CV_END     = 3'b010,  //
+          BUSY       = 3'b011,  //wait for the busy signal to low
+          RD_START   = 3'b100,  //issue the rd and cs signal to begin read
+          READ_A     = 3'b101, 
+          READ_B     = 3'b110, 
+          FS_END     = 3'b111; 
+
+reg[7:0] cnt;
+reg[2:0] state;
+
+always @(posedge clk) 
+begin
+    cnt <= cnt +  8'd1;
+    if (cnt == 8'd200)
+         cnt <= 0;
+end
+			  
+always @(posedge clk) 
+begin
+     if (!rst)
+     begin
+         state <= FS_START;
+         rd <= 1;
+         cnvst <= 1;
+         valid <= 0;
+     end
+     else 
+         case(state)
+            FS_START:
+                begin
+                    state <= CV_START;
+                    valid <= 0;
+                end
+            CV_START:
+                begin
+                    cnvst <= 0;
+                    rd <= 1;
+                    state <= CV_END;
+                end
+            CV_END:
+                begin
+                    cnvst <= 1;
+                    state <= BUSY;
+                end
+            BUSY:
+                begin
+                    if (busy==0) 
+                    begin
+                       state <= RD_START;
+                    end
+                    else 
+                       state <= BUSY;
+                end
+            RD_START:
+                begin
+                    rd <= 0;  //read the A channel data
+                    ab <= 1;
+                    state <= READ_A;
+                end
+            READ_A:
+                begin
+                    adata <= datai;
+                    ab <= 0;   //read the B channel data
+                    state <= READ_B;
+                end
+            READ_B:
+                begin
+                    bdata <= datai;
+                    rd <= 1;
+                    valid <= 1;
+                    state <= FS_END;
+                end
+            FS_END:
+                begin
+                    valid <= 0;
+                    if (cnt== 8'd200)
+                    begin
+                       state <= FS_START;
+                    end
+                end
+     
+            default:
+                begin
+                
+                end
+         endcase
+end
+
+
+endmodule                     
+

@@ -1,0 +1,202 @@
+module transmitter_fiber_dac(
+        output reg tx,
+        output reg rqi,
+        output reg h,
+        input clk,
+        input validi,
+        input [39:0] datai,
+        input io,  //connected to a IO Board, active high
+        input b
+);  
+           
+reg[31:0] head = 32'h7cd215d8; 
+reg[39:0] DIOdata = 40'h0;
+reg[39:0] DIOtemp = 40'h0;
+reg[15:0] crc, crc_tmp;
+
+
+reg[7:0] cnt;
+reg[3:0] sync = 4'b1010;
+reg even_bit;
+integer len;
+reg[3:0] temp;
+
+initial
+begin
+   cnt = 0;
+   rq  = 0;
+   rqi = 0; 
+   even_bit = 1'b0; 
+   h = 0;
+end
+
+always @(posedge clk) 
+begin
+    if (cnt < 8'd200)
+        cnt = cnt +  8'd1;	 
+	 else 
+	     cnt = 0;
+end
+
+
+always @(posedge clk)  
+begin
+    if (cnt < 32) begin  
+        tx <=  head[31];
+        head <= {head[30:0],head[31]};
+        if (cnt==31) begin
+            rq  <= 1;       //read req signal to ADC FIFO
+            rqi <= 1;       //read req signal to IO FIFO
+        end
+    end
+    else if (cnt == 32) begin     
+        if (b==1) begin //ADC board
+            if (valida)
+                fifodata <= data[63:0];
+            else  
+                fifodata <= fifodata;  //fifotemp;
+            
+            if (validi) begin
+                DIOdata <= datai[39:0];  
+                DIOtemp <= datai[39:0];
+            end
+            else begin//if can not get the data, then use the last time data to tx.
+                DIOdata <= DIOtemp;
+            end 
+        end
+        else if (b==0) begin
+            fifodata <= 64'h5555_5555_5555_5555; //fifotemp;
+            if (io) begin
+                if (validi) begin
+                    DIOdata <= datai[39:0];  
+                    DIOtemp <= datai[39:0];
+                end
+                else begin //if can not get the data, then use the last time data to tx.
+                    DIOdata <= DIOtemp;
+                end
+            end
+            else begin
+                DIOdata <= 40'h55555555;
+                DIOtemp <= 40'h55555555;                
+            end
+        end
+        tx <= b;  //b is the sender  ADC - tx= 1; DAC - tx=0
+        crc_tmp = 16'b0;    //触发器中的初始值十分重要 
+    end 
+    else if (cnt == 33) begin   //IO- TX=1; NO_IO - TX=0
+        tx  <= 1;  //IO placeholder
+        rq  <= 0; 
+        rqi <= 0;
+        crc_adc_io;
+    end
+    else if (cnt >= 34 && cnt<66) begin //tx out first 4 bytes ADC or DAC data (4 bytes)
+        tx <= fifodata[63];
+	    fifodata[63:0] <= {fifodata[62:0], fifodata[63]};
+    end
+    else if (cnt>=66 && cnt<70) begin //for better sync, insert some data into the frame
+        tx <= sync[3];
+        sync[3:0] <= {sync[2:0], sync[3]};
+    end
+    else if (cnt>=70 && cnt<102) begin //tx out second 4 bytes ADC or DAC data (4 bytes)
+        tx <= fifodata[63];
+	    fifodata[63:0] <= {fifodata[62:0], fifodata[63]};
+	    if (cnt==101) crc <= crc_tmp;  
+        else crc <= 16'h0;
+    end
+    else if (cnt>=102 && cnt<122) begin//the first 20 bits of IO data.
+        tx            <= DIOdata[39];
+	    DIOdata[39:0] <= {DIOdata[38:0], DIOdata[39]};
+    end
+    else if (cnt>=122 && cnt<126) begin //for better sync, insert some data into the frame
+        tx        <= sync[3];
+        sync[3:0] <= {sync[2:0], sync[3]};
+    end
+    else if (cnt>=126 && cnt<146) begin //the second 20 bits of IO data.
+        tx            <= DIOdata[39];
+	    DIOdata[39:0] <= {DIOdata[38:0], DIOdata[39]};
+    end
+    else if (cnt>=146 && cnt<162) begin//Tx CRC 16 bits
+        tx  <=  crc[15];
+        crc <=  {crc[14:0],crc[15]};
+    end
+    else begin
+        send_sync;
+    end
+    
+end
+
+
+task send_sync;
+begin
+   case (even_bit)
+        1'b1: begin
+           tx <= 0;
+           even_bit <= 1'b0;
+        end
+        1'b0: begin
+           tx <= 1;
+           even_bit <= 1'b1; 
+        end
+    endcase
+end
+endtask
+
+task crc_adc_io;
+integer   i,k;
+reg[7:0]  data_in;
+reg       feedback;
+begin
+    crc_tmp = 16'b0;
+    for(k=0; k<13; k=k+1)
+    begin
+         if (k==0)
+                 data_in = fifodata[7:0];
+         else if (k==1)
+                 data_in = fifodata[15:8]; 
+         else if (k==2)
+                 data_in = fifodata[23:16];
+    	   else if (k==3)
+                 data_in = fifodata[31:24];
+    	   else if (k==4)
+                 data_in = fifodata[39:32];
+    	   else if (k==5)
+                 data_in = fifodata[47:40];
+    	   else if (k==6)
+                 data_in = fifodata[55:48];
+    	   else if (k==7)
+                 data_in = fifodata[63:56];
+         else if (k==8)
+                 data_in = DIOdata[7:0];
+         else if (k==9)
+                 data_in = DIOdata[15:8];
+         else if (k==10)
+                 data_in = DIOdata[23:16];
+         else if (k==11)
+                 data_in = DIOdata[31:24];
+         else if (k==12)
+                 data_in = {4'b0000, DIOdata[35:32]};
+         for(i=7; i>=0; i=i-1)
+         begin
+             feedback     = crc_tmp[15] ^ data_in[i];
+             crc_tmp[15]  = crc_tmp[14];
+             crc_tmp[14]  = crc_tmp[13];
+             crc_tmp[13]  = crc_tmp[12];
+             crc_tmp[12]  = crc_tmp[11] ^ feedback;
+             crc_tmp[11]  = crc_tmp[10];
+             crc_tmp[10]  = crc_tmp[9];
+             crc_tmp[9]   = crc_tmp[8];
+             crc_tmp[8]   = crc_tmp[7];
+             crc_tmp[7]   = crc_tmp[6];
+             crc_tmp[6]   = crc_tmp[5];
+             crc_tmp[5]   = crc_tmp[4] ^ feedback;
+             crc_tmp[4]   = crc_tmp[3];
+             crc_tmp[3]   = crc_tmp[2];
+             crc_tmp[2]   = crc_tmp[1];
+             crc_tmp[1]   = crc_tmp[0];
+             crc_tmp[0]   = feedback;
+         end
+    end
+end
+endtask
+
+endmodule                     

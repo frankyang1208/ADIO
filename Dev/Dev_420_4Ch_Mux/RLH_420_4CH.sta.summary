@@ -1,0 +1,161 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 100C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : -1.333
+TNS   : -1.333
+
+Type  : Slow 1200mV 100C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 81.855
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 92.709
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 497.912
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.337
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 0.381
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.420
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.421
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.840
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'CLOCK'
+Slack : 5.000
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 49.718
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 49.719
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 249.744
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : -0.824
+TNS   : -0.824
+
+Type  : Slow 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 83.809
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 93.425
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 498.227
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.330
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 0.343
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.358
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.359
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.834
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'CLOCK'
+Slack : 5.000
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 49.707
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 49.713
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 249.735
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 1.105
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 91.260
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 96.509
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 499.042
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.127
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 0.147
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.177
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.184
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 1.093
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'CLOCK'
+Slack : 5.000
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 49.727
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 49.728
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'inst|inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 249.798
+TNS   : 0.000
+
+------------------------------------------------------------

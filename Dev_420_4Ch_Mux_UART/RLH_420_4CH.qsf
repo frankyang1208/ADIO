@@ -1,0 +1,186 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2011 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 64-Bit
+# Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+# Date created = 09:12:04  September 05, 2017
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		RLH_420_4CH_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22I7
+set_global_assignment -name TOP_LEVEL_ENTITY RLH_420_4CH
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "11.0 SP1"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "09:12:04  SEPTEMBER 05, 2017"
+set_global_assignment -name LAST_QUARTUS_VERSION "11.0 SP1"
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP "-40"
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name ENABLE_INIT_DONE_OUTPUT OFF
+set_location_assignment PIN_23 -to CLOCK
+set_location_assignment PIN_83 -to FIBERLED
+set_location_assignment PIN_80 -to FIBER_STATUS
+set_location_assignment PIN_100 -to LED[0]
+set_location_assignment PIN_86 -to LED[1]
+set_location_assignment PIN_87 -to LED[2]
+set_location_assignment PIN_85 -to LED[3]
+set_location_assignment PIN_71 -to D1[0]
+set_location_assignment PIN_72 -to D1[1]
+set_location_assignment PIN_38 -to D1[2]
+set_location_assignment PIN_39 -to D1[3]
+set_location_assignment PIN_42 -to D1[4]
+set_location_assignment PIN_43 -to D1[5]
+set_location_assignment PIN_44 -to D1[6]
+set_location_assignment PIN_46 -to D1[7]
+set_location_assignment PIN_49 -to D1[8]
+set_location_assignment PIN_50 -to D1[9]
+set_location_assignment PIN_51 -to D1[10]
+set_location_assignment PIN_52 -to D1[11]
+set_location_assignment PIN_53 -to D1[12]
+set_location_assignment PIN_54 -to D1[13]
+set_location_assignment PIN_55 -to D1[14]
+set_location_assignment PIN_58 -to D1[15]
+set_location_assignment PIN_110 -to D2[0]
+set_location_assignment PIN_111 -to D2[1]
+set_location_assignment PIN_114 -to D2[2]
+set_location_assignment PIN_115 -to D2[3]
+set_location_assignment PIN_119 -to D2[4]
+set_location_assignment PIN_120 -to D2[5]
+set_location_assignment PIN_121 -to D2[6]
+set_location_assignment PIN_124 -to D2[7]
+set_location_assignment PIN_125 -to D2[8]
+set_location_assignment PIN_126 -to D2[9]
+set_location_assignment PIN_127 -to D2[10]
+set_location_assignment PIN_128 -to D2[11]
+set_location_assignment PIN_129 -to D2[12]
+set_location_assignment PIN_132 -to D2[13]
+set_location_assignment PIN_133 -to D2[14]
+set_location_assignment PIN_135 -to D2[15]
+set_location_assignment PIN_76 -to BUSY[0]
+set_location_assignment PIN_75 -to CS[0]
+set_location_assignment PIN_73 -to READ[0]
+set_location_assignment PIN_64 -to CNVST[0]
+set_location_assignment PIN_70 -to AB[0]
+set_location_assignment PIN_77 -to BUSY[1]
+set_location_assignment PIN_144 -to CS[1]
+set_location_assignment PIN_142 -to READ[1]
+set_location_assignment PIN_138 -to CNVST[1]
+set_location_assignment PIN_141 -to AB[1]
+set_location_assignment PIN_59 -to RESET[0]
+set_location_assignment PIN_74 -to A0[0]
+set_location_assignment PIN_136 -to RESET[1]
+set_location_assignment PIN_143 -to A0[1]
+set_global_assignment -name POWER_DEFAULT_INPUT_IO_TOGGLE_RATE 12.5%
+set_location_assignment PIN_1 -to TP1
+set_location_assignment PIN_104 -to TP2
+set_location_assignment PIN_105 -to TP3
+set_location_assignment PIN_106 -to TP4
+set_global_assignment -name USE_CONFIGURATION_DEVICE ON
+set_global_assignment -name CRC_ERROR_OPEN_DRAIN OFF
+set_global_assignment -name OUTPUT_IO_TIMING_NEAR_END_VMEAS "HALF VCCIO" -rise
+set_global_assignment -name OUTPUT_IO_TIMING_NEAR_END_VMEAS "HALF VCCIO" -fall
+set_global_assignment -name OUTPUT_IO_TIMING_FAR_END_VMEAS "HALF SIGNAL SWING" -rise
+set_global_assignment -name OUTPUT_IO_TIMING_FAR_END_VMEAS "HALF SIGNAL SWING" -fall
+set_location_assignment PIN_66 -to TX_FIBER
+set_location_assignment PIN_68 -to RX_FIBER
+set_location_assignment PIN_84 -to BRD
+set_location_assignment PIN_2 -to TX_IO
+set_location_assignment PIN_33 -to RX_IO
+set_location_assignment PIN_34 -to ALARM
+set_global_assignment -name LL_ENABLED ON -section_id Region_0
+set_global_assignment -name LL_AUTO_SIZE OFF -section_id Region_0
+set_global_assignment -name LL_STATE LOCKED -section_id Region_0
+set_global_assignment -name LL_RESERVED OFF -section_id Region_0
+set_global_assignment -name LL_SECURITY_ROUTING_INTERFACE OFF -section_id Region_0
+set_global_assignment -name LL_IGNORE_IO_BANK_SECURITY_CONSTRAINT OFF -section_id Region_0
+set_global_assignment -name LL_PR_REGION OFF -section_id Region_0
+set_global_assignment -name LL_WIDTH 19 -section_id Region_0
+set_global_assignment -name LL_HEIGHT 14 -section_id Region_0
+set_global_assignment -name LL_ORIGIN X11_Y9 -section_id Region_0
+set_global_assignment -name LL_ENABLED ON -section_id Region_1
+set_global_assignment -name LL_AUTO_SIZE OFF -section_id Region_1
+set_global_assignment -name LL_STATE LOCKED -section_id Region_1
+set_global_assignment -name LL_RESERVED OFF -section_id Region_1
+set_global_assignment -name LL_SECURITY_ROUTING_INTERFACE OFF -section_id Region_1
+set_global_assignment -name LL_IGNORE_IO_BANK_SECURITY_CONSTRAINT OFF -section_id Region_1
+set_global_assignment -name LL_PR_REGION OFF -section_id Region_1
+set_global_assignment -name LL_WIDTH 9 -section_id Region_1
+set_global_assignment -name LL_HEIGHT 4 -section_id Region_1
+set_global_assignment -name LL_ORIGIN X10_Y5 -section_id Region_1
+set_global_assignment -name CYCLONEIII_CONFIGURATION_DEVICE AUTO
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_location_assignment PIN_32 -to IO_CONNECTED
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_location_assignment PIN_60 -to EOC[0]
+set_location_assignment PIN_137 -to EOC[1]
+set_location_assignment PIN_10 -to SUB_CLK
+set_location_assignment PIN_11 -to STATUS2SUB
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_global_assignment -name VERILOG_FILE uartrx.v
+set_global_assignment -name VERILOG_FILE uart_frame_parser.v
+set_global_assignment -name VERILOG_FILE uarttx.v
+set_global_assignment -name VERILOG_FILE uarttx_frame_sender_repeat.v
+set_global_assignment -name VERILOG_FILE div256.v
+set_global_assignment -name VERILOG_FILE TxIOData.v
+set_global_assignment -name VERILOG_FILE RxIOData.v
+set_global_assignment -name VERILOG_FILE DIOTX.v
+set_global_assignment -name VERILOG_FILE DIORX.v
+set_global_assignment -name VERILOG_FILE DIOFIFO.v
+set_global_assignment -name VERILOG_FILE DIOBUFF.v
+set_global_assignment -name VERILOG_FILE muxpin.v
+set_global_assignment -name VERILOG_FILE weifen.v
+set_global_assignment -name VERILOG_FILE shizhongyuan.v
+set_global_assignment -name VERILOG_FILE receiver.v
+set_global_assignment -name VERILOG_FILE kongzhi.v
+set_global_assignment -name VERILOG_FILE jianxian.v
+set_global_assignment -name VERILOG_FILE high_bitsync.v
+set_global_assignment -name VERILOG_FILE div32.v
+set_global_assignment -name VERILOG_FILE DAC.v
+set_global_assignment -name QIP_FILE PLL.qip
+set_global_assignment -name BDF_FILE Main_CLK.bdf
+set_global_assignment -name BDF_FILE RLH_420_4CH.bdf
+set_global_assignment -name QIP_FILE fifo1.qip
+set_global_assignment -name QIP_FILE fifo2.qip
+set_global_assignment -name VERILOG_FILE transmitter.v
+set_global_assignment -name VERILOG_FILE reset.v
+set_global_assignment -name VERILOG_FILE d.v
+set_global_assignment -name VERILOG_FILE ADCControl.v
+set_global_assignment -name VERILOG_FILE ADC.v
+set_global_assignment -name VERILOG_FILE DACControl.v
+set_global_assignment -name BDF_FILE busIO.bdf
+set_global_assignment -name BDF_FILE muxbus.bdf
+set_global_assignment -name VERILOG_FILE ledctr.v
+set_global_assignment -name BDF_FILE led.bdf
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

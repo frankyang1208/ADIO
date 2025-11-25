@@ -1,0 +1,35 @@
+
+State Machine - |RLH_420_4CH|reset:inst4|state
+Name state.FS_RST_END state.FS_KEEP_RST state.FS_RESET state.FS_START state.FS_END 
+state.FS_START 0 0 0 0 0 
+state.FS_RESET 0 0 1 1 0 
+state.FS_KEEP_RST 0 1 0 1 0 
+state.FS_RST_END 1 0 0 1 0 
+state.FS_END 0 0 0 1 1 
+
+State Machine - |RLH_420_4CH|DAC:inst20|DACControl:b2v_inst|dac_state
+Name dac_state.FS_2ST_END dac_state.FS_LDAC2B dac_state.FS_WR_PUTDATB dac_state.FS_SEL_CHB dac_state.FS_1ST_END dac_state.FS_LDAC2A dac_state.FS_WR_PUTDATA dac_state.FS_SEL_CHA dac_state.FS_RD_FIFO dac_state.FS_RQ dac_state.FS_START 
+dac_state.FS_START 0 0 0 0 0 0 0 0 0 0 0 
+dac_state.FS_RQ 0 0 0 0 0 0 0 0 0 1 1 
+dac_state.FS_RD_FIFO 0 0 0 0 0 0 0 0 1 0 1 
+dac_state.FS_SEL_CHA 0 0 0 0 0 0 0 1 0 0 1 
+dac_state.FS_WR_PUTDATA 0 0 0 0 0 0 1 0 0 0 1 
+dac_state.FS_LDAC2A 0 0 0 0 0 1 0 0 0 0 1 
+dac_state.FS_1ST_END 0 0 0 0 1 0 0 0 0 0 1 
+dac_state.FS_SEL_CHB 0 0 0 1 0 0 0 0 0 0 1 
+dac_state.FS_WR_PUTDATB 0 0 1 0 0 0 0 0 0 0 1 
+dac_state.FS_LDAC2B 0 1 0 0 0 0 0 0 0 0 1 
+dac_state.FS_2ST_END 1 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |RLH_420_4CH|ADC:inst7|ADCControl:b2v_inst|state
+Name state.FS_WAIT state.FS_END state.FS_AVG state.FS_READ_B state.FS_READ_A state.FS_RD_START state.FS_BUSY state.FS_CV_END state.FS_CV_START state.FS_START 
+state.FS_START 0 0 0 0 0 0 0 0 0 0 
+state.FS_CV_START 0 0 0 0 0 0 0 0 1 1 
+state.FS_CV_END 0 0 0 0 0 0 0 1 0 1 
+state.FS_BUSY 0 0 0 0 0 0 1 0 0 1 
+state.FS_RD_START 0 0 0 0 0 1 0 0 0 1 
+state.FS_READ_A 0 0 0 0 1 0 0 0 0 1 
+state.FS_READ_B 0 0 0 1 0 0 0 0 0 1 
+state.FS_AVG 0 0 1 0 0 0 0 0 0 1 
+state.FS_END 0 1 0 0 0 0 0 0 0 1 
+state.FS_WAIT 1 0 0 0 0 0 0 0 0 1 

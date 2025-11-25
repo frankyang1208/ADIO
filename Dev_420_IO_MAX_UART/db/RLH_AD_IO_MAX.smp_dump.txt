@@ -1,0 +1,35 @@
+
+State Machine - |RLH_AD_IO_MAX|uart_frame_parser:inst7|state
+Name state.RECEIVING 
+state.IDLE 0 
+state.RECEIVING 1 
+
+State Machine - |RLH_AD_IO_MAX|uart_frame_parser:inst7|uartrx:uartrx_inst|state
+Name state.STOP_BIT state.RECEIVE state.START_BIT state.IDLE 
+state.IDLE 0 0 0 0 
+state.START_BIT 0 0 1 1 
+state.RECEIVE 0 1 0 1 
+state.STOP_BIT 1 0 0 1 
+
+State Machine - |RLH_AD_IO_MAX|manipulate_led_io:inst3|state
+Name state.FS_OUTPUT state.FS_READ_DATA state.FS_READ_REQ state.FS_IDLE 
+state.FS_IDLE 0 0 0 0 
+state.FS_READ_REQ 0 0 1 1 
+state.FS_READ_DATA 0 1 0 1 
+state.FS_OUTPUT 1 0 0 1 
+
+State Machine - |RLH_AD_IO_MAX|scan_io_data:inst8|state
+Name state.000 state.SM_WRITE_REQ state.SM_SCAN 
+state.000 0 0 0 
+state.SM_SCAN 1 0 1 
+state.SM_WRITE_REQ 1 1 0 
+
+State Machine - |RLH_AD_IO_MAX|uarttx_frame_sender_repeat:inst10|state
+Name state.110 state.101 state.100 state.011 state.010 state.001 state.000 
+state.000 0 0 0 0 0 0 0 
+state.001 0 0 0 0 0 1 1 
+state.010 0 0 0 0 1 0 1 
+state.011 0 0 0 1 0 0 1 
+state.100 0 0 1 0 0 0 1 
+state.101 0 1 0 0 0 0 1 
+state.110 1 0 0 0 0 0 1 

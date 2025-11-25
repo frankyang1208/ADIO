@@ -1,0 +1,92 @@
+module Write2Output(
+                  output reg[15:0] io1, 
+                  output reg[15:0] io2,     
+                  output reg[15:0] led1,
+                  output reg[15:0] led2,
+                  output reg rq,
+                  
+                  input [35:0] idata,
+                  input valid,
+                  input b,
+                  input sb,
+                  input clk
+                  ); 
+                  
+reg[7:0] cnt;
+reg[35:0] data;
+reg[35:0] tdata;
+reg rxb;
+reg rxsb;
+
+
+always @(posedge clk) 
+begin
+    cnt = cnt +  8'd1;
+end              
+           
+initial
+begin
+    cnt = 0;
+    led1 = 16'h0;
+    led2 = 16'h0;
+    io1 = 16'h0;
+    io2 = 16'h0;
+    rq  = 0;
+    data = 36'h0;
+    tdata = 36'h0;
+    rxb = 1;
+    rxsb = 1;
+end
+			  
+always @(posedge clk) 
+begin
+         if (cnt ==  0)   
+            begin
+               if (b == 0 || sb == 0)
+                  rq < 1;
+               else 
+                 rq < 0;
+            end
+         else if (cnt == 1)
+             begin
+                 if (valid==1)
+                   begin
+                     data <= idata;
+                     data <= tdata;
+                   end
+                 else 
+                    data <= tdata;
+                 
+                 rq <= 0;
+              end 
+         else if (cnt == 2)
+              begin
+                 rxb <= data[0];
+                 rxsb <= data[1]; 
+              end
+        else if (cnt==3)
+              begin
+                  if (b==0 && rxb==1) //if the main board is a output, then write the received data to output.
+                    begin
+                        io1[15:0] <= data[17:2];
+                        led1[15:0] <= data[17:2];
+                    end
+                  else 
+                    begin
+                        io1[15:0] <= 16'hz;
+                        led1[15:0] <= 16'h0; 
+                    end
+                        
+                  if (sb==0 && rxsb==1) //if the main board is a output, then write the received data to output.
+                    begin
+                        io2[15:0] <= data[34:19];
+                        led2[15:0] <= data[34:19];
+                    end
+                  else 
+                    begin    
+                        io2[15:0] <= 16'hz;
+                        led2[15:0] <= 16'h0;
+                    end
+              end
+end
+endmodule 

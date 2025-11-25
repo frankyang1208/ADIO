@@ -1,0 +1,10 @@
+Warning (10268): Verilog HDL information at receiver_fiber.v(97): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at receiver_io.v(69): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at transmitter_io.v(54): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at TxIOData.v(40): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at RxIOData.v(44): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at receiver.v(98): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at transmitter.v(51): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at ADCControl.v(60): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at DACControl.v(48): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at transmitter_fiber_dac.v(43): always construct contains both blocking and non-blocking assignments

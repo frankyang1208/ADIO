@@ -1,0 +1,6 @@
+
+State Machine - |RLH_AD_IO_MAX|manipulate_led_io:inst3|state
+Name state.FS_OUTPUT state.FS_READ_REQ state.FS_READ_DATA 
+state.FS_READ_REQ 0 0 0 
+state.FS_READ_DATA 0 1 1 
+state.FS_OUTPUT 1 1 0 

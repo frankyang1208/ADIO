@@ -1,0 +1,72 @@
+module muxpin(
+    output reg[1:0] rw,
+    output reg[1:0] cnld,
+    output reg[1:0] rstp,
+    output reg[1:0] abp,
+    output reg[1:0] a0p,
+    output reg[3:0] led,
+    
+    input[1:0] rd,
+    input[1:0] wr,
+     
+    input[1:0] cn,
+    input[1:0] ld,
+    
+    input[1:0] rst,
+    input[1:0] rs,
+    
+    input[1:0] ab,
+    input[1:0] a0d,
+    input[1:0] a1d,
+    
+    input[3:0] leda,
+    input[3:0] ledd,
+    input[2:0] a//, //3 bit board of type; 
+    //input clk   
+);
+
+
+always@(*)
+//always @(posedge clk) 
+begin
+    case(a[2:0])
+    	3'b001:
+    	   begin
+    	        rw = rd;
+    	        cnld = cn;
+    	        rstp  = rst;
+    	        abp   = ab;
+    	        a0p   = 2'b00;
+    	        led   = leda;
+    	   end 
+    	3'b010: 
+    	   begin
+    	        rw = wr;
+    	        cnld = ld;
+    	        rstp  = rs;
+    	        abp   = a1d;
+    	        a0p   = a0d;
+    	        led   = ledd;
+    	   end
+    	default:
+    	  begin
+    	   
+    	       rw = 2'b00;
+    	       cnld = 2'b00;
+    	       rstp  = 2'b11;
+    	       abp   = 2'b00;
+    	       a0p   = 2'b00;
+    	       led   = 4'b0000;
+    	       /***
+    	       rw = rd;
+    	        cnld = cn;
+    	        rstp  = rst;
+    	        abp   = ab;
+    	        a0p   = 2'b00;
+    	        led   = leda;
+    	        ***/
+    	  end
+    endcase
+end	
+
+endmodule 

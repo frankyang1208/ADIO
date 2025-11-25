@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="RLH_420_4CH">
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|DAC:inst20|fifo2:b2v_inst4|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_qve1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|ADC:inst7|fifo1:b2v_inst9|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_glf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|DIOFIFO:inst15|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_mjf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|DIOFIFO:inst22|dcfifo:dcfifo_component" CBX_FILE_NAME="dcfifo_mjf1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|Main_CLK:inst|PLL:inst|altpll:altpll_component" CBX_FILE_NAME="PLL_altpll.v"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RLH_420_4CH|uarttx_frame_sender_repeat:inst16|uarttx:uart|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_6bm.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
