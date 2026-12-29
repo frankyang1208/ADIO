@@ -155,4 +155,4 @@ The folder descriptions are based on the directory names and do not establish re
 
 ## Source Repository
 
-[Analog-Input-Output-32CH-IO](https://github.com/frankyang1208/Analog-Input-Output-32CH-IO)
+[Cyclone10LP-FPGA-Modular-Fiber-IO](https://github.com/frankyang1208/Cyclone10LP-FPGA-Modular-Fiber-IO)
