@@ -1,8 +1,0 @@
-Warning: Node: high_bitsync:inst19|out_clk was determined to be a clock but was found without an associated clock assignment.
-Warning: Node: div256:inst5|out was determined to be a clock but was found without an associated clock assignment.
-Critical Warning: Timing requirements not met
-Warning: Node: high_bitsync:inst19|out_clk was determined to be a clock but was found without an associated clock assignment.
-Warning: Node: div256:inst5|out was determined to be a clock but was found without an associated clock assignment.
-Critical Warning: Timing requirements not met
-Warning: Node: high_bitsync:inst19|out_clk was determined to be a clock but was found without an associated clock assignment.
-Warning: Node: div256:inst5|out was determined to be a clock but was found without an associated clock assignment.
