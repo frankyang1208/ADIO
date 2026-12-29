@@ -1,4 +1,0 @@
-Warning: Ignored filter at RLH_420_4CH.sdc(26): CLOCK could not be matched with a port
-Warning: Ignored create_clock at RLH_420_4CH.sdc(26): Argument <targets> is an empty collection
-Critical Warning: Timing requirements not met
-Critical Warning: Timing requirements not met
